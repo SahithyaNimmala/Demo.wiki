@@ -9,3 +9,5 @@ https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.8.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.9.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.10.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.11.PNG
+https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.12.PNG
+https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.13.PNG
