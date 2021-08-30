@@ -24,3 +24,5 @@ https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.23.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.24.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.25.PNG
 https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.26.PNG
+https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.27.PNG
+https://github.com/SahithyaNimmala/Demo/blob/main/ICP1%20IMAGES/ICP%201.28.PNG
